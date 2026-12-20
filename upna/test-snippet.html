@@ -1,0 +1,7 @@
+<!-- Paste into a UPNA field (preview only), then check the 4 lines below and delete it. -->
+<style>.al-test{color:#96004b;font-weight:700}</style>
+<p class="al-test">1. If this line is dark red and bold, &lt;style&gt; is kept → hover effects will work.</p>
+<p>2. Icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="#FA580F" aria-hidden="true"><path d="M12 0l3 9h9l-7 6 3 9-8-6-8 6 3-9-7-6h9z"/></svg> ← if you see an orange star, inline SVG is kept → icons will work.</p>
+<p style="color:#1E7D0A;border:2px solid #1E7D0A;padding:4px 8px;border-radius:8px">3. If this line is green with a rounded border, style="" attributes are kept → the layout will work.</p>
+<p id="al-js">4. If the next line says "JS OK", &lt;script&gt; is kept (optional, nothing depends on it).</p>
+<script>document.getElementById('al-js').insertAdjacentHTML('afterend','<p style="color:#FA580F"><b>JS OK</b></p>')</script>

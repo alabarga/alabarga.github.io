@@ -36,7 +36,7 @@ T = [  # (en, es, eu)
 ("▸ Scientific coordinator of genomics conferences and workshops", "▸ Coordinador científico de congresos y talleres de genómica", "▸ Genomikako kongresu eta tailerren koordinatzaile zientifikoa"),
 ("▸ DBCLS BioHackathons (2010, 2011, 2013) and BioHackathon Japan 2023", "▸ BioHackathons del DBCLS (2010, 2011, 2013) y BioHackathon Japan 2023", "▸ DBCLS BioHackathonak (2010, 2011, 2013) eta BioHackathon Japan 2023"),
 (">Teaching<", ">Docencia<", ">Irakaskuntza<"),
-("▸ Associate Professor, Dept. of Statistics, Computer Science &amp; Mathematics, UPNA", "▸ Profesor asociado, Dpto. de Estadística, Informática y Matemáticas, UPNA", "▸ Irakasle elkartua, Estatistika, Informatika eta Matematika Saila, NUP"),
+("▸ Associate Professor of Bioinformatics, Dept. of Health Sciences, UPNA", "▸ Profesor asociado de Bioinformática, Dpto. de Ciencias de la Salud, UPNA", "▸ Bioinformatikako irakasle elkartua, Osasun Zientziak Saila, NUP"),
 ("▸ MSc in Data Science, Universitat Oberta de Catalunya (since 2021)", "▸ Máster en Ciencia de Datos, Universitat Oberta de Catalunya (desde 2021)", "▸ Datu Zientziako Masterra, Universitat Oberta de Catalunya (2021etik)"),
 ("▸ Lead Teacher, Data Analytics Bootcamp, Ironhack (since 2019)", "▸ Profesor principal, Data Analytics Bootcamp, Ironhack (desde 2019)", "▸ Irakasle nagusia, Data Analytics Bootcamp, Ironhack (2019tik)"),
 (">Open-source software<", ">Software libre<", ">Software librea<"),

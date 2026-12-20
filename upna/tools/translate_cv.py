@@ -6,9 +6,9 @@ en = (root / "cv-en.html").read_text()
 T = [  # (en, es, eu)
 ("Breve CV · EN", "Breve CV · ES", "Breve CV · EU"),
 (">Head of Health Data Lab<", ">Director del Health Data Lab<", ">Health Data Lab-eko zuzendaria<"),
-("Associate Professor · Dept. of Statistics, Computer Science &amp; Mathematics · Universidad Pública de Navarra<br>PhD (UPNA 2024, International Doctorate) · Graph neural networks for multi-omics",
- "Profesor asociado · Dpto. de Estadística, Informática y Matemáticas · Universidad Pública de Navarra<br>Doctor (UPNA 2024, Mención Internacional) · Redes neuronales de grafos para multi-ómica",
- "Irakasle elkartua · Estatistika, Informatika eta Matematika Saila · Nafarroako Unibertsitate Publikoa<br>Doktorea (NUP 2024, Nazioarteko Aipamena) · Grafoen sare neuronalak multi-omikarako"),
+("Associate Professor of Bioinformatics · Dept. of Health Sciences · Universidad Pública de Navarra<br>PhD (UPNA 2024, International Doctorate) · Graph neural networks for multi-omics",
+ "Profesor asociado de Bioinformática · Dpto. de Ciencias de la Salud · Universidad Pública de Navarra<br>Doctor (UPNA 2024, Mención Internacional) · Redes neuronales de grafos para multi-ómica",
+ "Bioinformatikako irakasle elkartua · Osasun Zientziak Saila · Nafarroako Unibertsitate Publikoa<br>Doktorea (NUP 2024, Nazioarteko Aipamena) · Grafoen sare neuronalak multi-omikarako"),
 (">Talks<", ">Charlas<", ">Hitzaldiak<"),
 ("Download CV (PDF)", "Descargar CV (PDF, EN)", "CVa deskargatu (PDF, EN)"),
 ("I build <strong style=\"color:#96004b\">AI systems that turn fragmented health data into computable knowledge</strong>, combining large-language-model agents, graph neural networks and semantic knowledge graphs. I deploy them at hospital and supercomputing scale.",

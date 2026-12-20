@@ -1,7 +1,15 @@
-- title: Head of Research Data, Barcelona Supercomputing Center, Spain
-  from: 2019
+- title: Founder & Technology Lead, MirrorHealth, Pamplona, Spain
+  from: 2026
   to: present
+  description: Co-founded MirrorHealth, a health data space mediation infrastructure that securely activates and standardizes clinical data to OMOP-CDM. I lead the technology, from agentic LLM pipelines for declarative OMOP mapping (LinkML) to federated-by-design data spaces aligned with the European Health Data Space, synthetic data and clinical digital twins.
+- title: Head of Research Data, Barcelona Supercomputing Center, Spain
+  from: 2023
+  to: 2025
   description: Creating a data research collaborative environment with the mechanisms and resources to make a real impact on the development of artificial intellligence tools for achieving the promises of personalized medicine in a context of real world evidence and data driven management of disease, from prevention to treatment
+- title: CTO, IOMED, Spain
+  from: 2019
+  to: 2022
+  description: Building a  Data Space Mediation Infrastructure that securely and compliantly activates healthcare data using Artificial Intelligence
 - title: Phd in Artificial Intelligence, Public University of Navarra, Spain
   from: 2019
   to: 2024
